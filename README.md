@@ -1,1 +1,1 @@
-# Projeto-Analise-de-Dados
+Este projeto foi desenvolvido como parte de um estudo prático em Análise de Dados, baseado em uma aula/tutorial. O objetivo foi aplicar técnicas de manipulação, tratamento e visualização de dados utilizando Python.
